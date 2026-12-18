@@ -240,3 +240,8 @@ h1,h2,h3,h4 { font-family: var(--serif); font-weight: 700; line-height: 1.12; co
   .site-footer .foot-grid { grid-template-columns: 1fr; }
   .brand .brand-sub { display:none; }
 }
+
+/* ---------- Accessibility (added Dec 2026) ---------- */
+.skip { position:absolute; left:-9999px; top:10px; z-index:400; background:#fff; color:var(--charcoal); padding:10px 16px; border-radius:10px; font-weight:600; box-shadow:var(--shadow-soft); }
+.skip:focus { left:12px; }
+a:focus-visible, button:focus-visible { outline:3px solid var(--accent-deep); outline-offset:3px; border-radius:6px; }
